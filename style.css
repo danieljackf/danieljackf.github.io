@@ -5,6 +5,7 @@
 
 body {
     font-family: 'Courier New', Courier, monospace;
+    color: white;
     background: url("background_image.jpg") center fixed;
     background-size: cover;
     background-repeat: no-repeat;
