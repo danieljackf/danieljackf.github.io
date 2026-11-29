@@ -33,6 +33,16 @@ p {
 a {
     display: block;
     margin-bottom: 10px;
+    color: #b6efff;
+    text-decoration: underline;
+    text-decoration-color: rgba(182, 239, 255, 0.8);
+    text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus-visible {
+    color: white;
+    text-decoration-color: white;
 }
 
 #clouds {
