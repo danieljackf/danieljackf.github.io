@@ -13,6 +13,14 @@ body {
     overflow-x: hidden;
 }
 
+body.home-page {
+    display: flow-root;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+}
+
 body::before {
     content: '';
     position: fixed;
@@ -60,6 +68,11 @@ a:hover,
 a:focus-visible {
     color: white;
     text-decoration-color: white;
+}
+
+.employer-link {
+    display: inline;
+    margin-bottom: 0;
 }
 
 #night-sky {
