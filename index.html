@@ -6,6 +6,9 @@
   <title>Personal Website</title>
   <link rel="icon" type="image/x-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
+  <script src="theme.js" defer></script>
+  <script src="night-sky.js" defer></script>
+  <script src="clouds-random.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -15,15 +18,8 @@
     <a href="https://github.com/danieljackf">Github</a>
     <a href="https://www.linkedin.com/in/daniel-flynn-936b841a1/">Linkedin</a>
   </div>
-  <div id="clouds">
-    <div class="cloud x1"></div>
-    <div class="cloud x2"></div>
-    <div class="cloud x3"></div>
-    <div class="cloud x4"></div>
-    <div class="cloud x5"></div>
-    <div class="cloud x6"></div>
-    <div class="cloud x7"></div>
-    <div class="cloud x8"></div>
-  </div>
+  <button id="theme-toggle" type="button" aria-pressed="true" aria-label="Switch to daylight clouds"></button>
+  <canvas id="night-sky" aria-hidden="true"></canvas>
+  <div id="clouds" aria-hidden="true"></div>
 </body>
 </html>
