@@ -178,7 +178,7 @@
     setTimeout(() => {
       if (document.documentElement.dataset.theme === 'day') return;
       hint.classList.add('visible');
-      setTimeout(() => hint.classList.remove('visible'), 15000);
+      setTimeout(() => hint.classList.remove('visible'), 6000);
     }, 3000);
   }
 
