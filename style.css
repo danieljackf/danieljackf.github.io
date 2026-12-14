@@ -57,7 +57,8 @@ p {
 
 a {
     display: block;
-    margin-bottom: 10px;
+    width: fit-content;
+    margin: 0 auto 10px;
     color: #b6efff;
     text-decoration: underline;
     text-decoration-color: rgba(182, 239, 255, 0.8);
