@@ -9,6 +9,7 @@
   <script src="theme.js" defer></script>
   <script src="night-sky.js" defer></script>
   <script src="clouds-random.js" defer></script>
+  <script src="shooting-stars.js" defer></script>
 </head>
 <body class="home-page">
   <div class="container">
@@ -17,9 +18,11 @@
     <a href="projects.html">Projects</a>
     <a href="https://github.com/danieljackf">Github</a>
     <a href="https://www.linkedin.com/in/daniel-flynn-936b841a1/">Linkedin</a>
+    <p id="shooting-star-hint" class="hint" aria-hidden="true">try clicking a shooting star</p>
   </div>
   <button id="theme-toggle" type="button" aria-pressed="true" aria-label="Switch to daylight clouds"></button>
   <canvas id="night-sky" aria-hidden="true"></canvas>
+  <canvas id="shooting-stars" aria-hidden="true"></canvas>
   <div id="clouds" aria-hidden="true"></div>
 </body>
 </html>
